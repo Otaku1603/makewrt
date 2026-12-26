@@ -10,7 +10,7 @@
 # See /LICENSE for more information.
 #
 
-name: Nx30pro OpenWrt Builder
+name: Nx30pro OpenWrt Builder (25.12 rebase)
 
 on:
   repository_dispatch:

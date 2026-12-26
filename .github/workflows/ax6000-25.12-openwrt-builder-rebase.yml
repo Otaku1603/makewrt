@@ -10,7 +10,7 @@
 # See /LICENSE for more information.
 #
 
-name: Ax6000 OpenWrt Builder
+name: Ax6000 OpenWrt Builder (25.12 rebase)
 
 on:
   repository_dispatch:
